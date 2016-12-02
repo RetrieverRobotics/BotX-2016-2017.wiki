@@ -15,3 +15,14 @@ frontRight = forward - strafe;
 backLeft = -forward + strafe;
 backRight = -forward - strafe;
 ```
+
+#Rotation Equations
+
+Clockwise here is a boolean.
+
+```c
+frontLeft = (96 - (strafe / 4)) * (clockwise ? 1 : -1);
+backLeft = (96 + (strafe / 4)) * (clockwise ? 1 : -1);
+frontRight = (-96 - (forward / 4)) * (clockwise ? 1 : -1);
+backRight = (-96 - (forward / 4)) * (clockwise ? 1 : -1);
+```
